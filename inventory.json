@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T21:48:46+00:00",
+ "updated": "2026-11-29T20:47:09+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
  "count": 241,
  "vehicles": [
@@ -1138,10 +1138,10 @@
    "cond": "used"
   },
   {
-   "vin": "5LMCJ2CA3PUL22203",
-   "stock": "ER25008A",
-   "name": "2023 Lincoln CORSAIR SUV",
-   "year": "2023",
+   "vin": "1FAHP2D96DG197357",
+   "stock": "ER25008B",
+   "name": "2013 Ford TAURUS SEDAN WHITE",
+   "year": "2013",
    "cond": "used"
   },
   {
