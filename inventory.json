@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T20:47:09+00:00",
+ "updated": "2026-12-02T11:05:03+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 241,
+ "count": 235,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -340,13 +340,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTFW6LD4TFB84337",
-   "stock": "FT26280",
-   "name": "2026 Ford F-150 HYBR KING RANCH 4WD",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTEW3K8XTKE99732",
    "stock": "FT26281",
    "name": "2026 Ford F-150 XLT 2WD SUPERCREW 5.",
@@ -389,13 +382,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTFW3L52TKE48444",
-   "stock": "FT26310",
-   "name": "2026 Ford F-150 XLT 4WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTFW2KD4TFC32851",
    "stock": "FT26319",
    "name": "2026 Ford F150 4X2 SUPERCREW STX - 1",
@@ -413,13 +399,6 @@
    "vin": "1FTFW3L88TKE96606",
    "stock": "FT26324",
    "name": "2026 Ford F-150 XLT 4WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW6LD7TFC33322",
-   "stock": "FT26330",
-   "name": "2026 Ford F-150 HYBR KING RANCH 4WD",
    "year": "2026",
    "cond": "new"
   },
@@ -599,13 +578,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTFW4L8XTFC45388",
-   "stock": "FT26402",
-   "name": "2026 Ford F-150 TREMOR 4WD SUPERCREW",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTFW7L55VFA20211",
    "stock": "FT27028",
    "name": "2027 Ford F-150 4X4 4X4 PICKUP TRUCK",
@@ -664,13 +636,6 @@
   {
    "vin": "3FTCW8TA3TRA23940",
    "stock": "MA26022",
-   "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "3FTCW8TA4TRB36425",
-   "stock": "MA26255",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
    "year": "2026",
    "cond": "new"
@@ -809,13 +774,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FT8W2BT5TED51322",
-   "stock": "SD26040",
-   "name": "2026 Ford SUPER DUTY LARIAT 4WD CREW",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FT8W2BT5TEE70150",
    "stock": "SD26197",
    "name": "2026 Ford SUPER DUTY LARIAT 4WD CREW",
@@ -882,13 +840,6 @@
    "vin": "1FT8W2BMXVEC69193",
    "stock": "SD27018",
    "name": "2027 Ford SUPER DUTY XL 4WD CREW CAB",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
-   "vin": "1FT8W2BM0VEC78355",
-   "stock": "SD27021",
-   "name": "2027 Ford SUPER DUTY KING RANCH 4WD",
    "year": "2027",
    "cond": "new"
   },
@@ -1058,13 +1009,6 @@
    "stock": "BR26302A",
    "name": "2022 Mercedes GLC WHITE",
    "year": "2022",
-   "cond": "used"
-  },
-  {
-   "vin": "1J4GA39168L626522",
-   "stock": "BR26312A",
-   "name": "2008 JEEP WRANGLER SUV",
-   "year": "2008",
    "cond": "used"
   },
   {
@@ -1292,13 +1236,6 @@
    "cond": "used"
   },
   {
-   "vin": "3TMCZ5AN8NM512488",
-   "stock": "FT26364A",
-   "name": "2022 Toyo TACOMA 4WD",
-   "year": "2022",
-   "cond": "used"
-  },
-  {
    "vin": "1GT49REY9PF124897",
    "stock": "FT26370A",
    "name": "2023 GMC SIERRA",
@@ -1317,6 +1254,13 @@
    "stock": "FT26391A",
    "name": "2019 GMC SIERRA",
    "year": "2019",
+   "cond": "used"
+  },
+  {
+   "vin": "1FTFW1E85NKD67968",
+   "stock": "FT26402A",
+   "name": "2022 Ford F-150 TRUCK",
+   "year": "2022",
    "cond": "used"
   },
   {
@@ -1397,10 +1341,10 @@
    "cond": "used"
   },
   {
-   "vin": "7SVAAABA1RX037324",
-   "stock": "P8133A",
-   "name": "2024 Toyo SEQUOIA SUV",
-   "year": "2024",
+   "vin": "5UX23EM09T9036761",
+   "stock": "P8133B",
+   "name": "2026 BMW X7 SUV",
+   "year": "2026",
    "cond": "used"
   },
   {
@@ -1628,6 +1572,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW1E57NFA89248",
+   "stock": "P8203",
+   "name": "2022 Ford F-150 PK WHITE",
+   "year": "2022",
+   "cond": "used"
+  },
+  {
    "vin": "5N1ED28T82C562715",
    "stock": "RA25139B",
    "name": "2002 Nissan XTERRA SUV SILVER",
@@ -1680,6 +1631,13 @@
    "vin": "1FT8W3BM9RED05239",
    "stock": "SD27002A",
    "name": "2024 Ford F-350 TRUCK CARBONIZED GRA",
+   "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FT8W3BT2REE92881",
+   "stock": "SD27021A",
+   "name": "2024 Ford SUPER DUTY KING RANCH 4WD",
    "year": "2024",
    "cond": "used"
   },
