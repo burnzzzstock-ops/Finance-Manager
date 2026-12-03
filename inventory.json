@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T11:05:03+00:00",
+ "updated": "2026-12-03T15:13:05+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 235,
+ "count": 233,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -34,13 +34,6 @@
   {
    "vin": "1FMDE7BH1TLB52611",
    "stock": "BR26303",
-   "name": "2026 Ford BRONCO BIG BEND 4 DOOR 4X4",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FMDE7BH2TLB51418",
-   "stock": "BR26308",
    "name": "2026 Ford BRONCO BIG BEND 4 DOOR 4X4",
    "year": "2026",
    "cond": "new"
@@ -634,13 +627,6 @@
    "cond": "new"
   },
   {
-   "vin": "3FTCW8TA3TRA23940",
-   "stock": "MA26022",
-   "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "3FTTW8S36TRB64424",
    "stock": "MA26356",
    "name": "2026 Ford MAVERICK H LARIAT AWD SUPE",
@@ -746,13 +732,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTER4GH8TLE71847",
-   "stock": "RA26393",
-   "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTER4GH5TLE69876",
    "stock": "RA26400",
    "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
@@ -763,13 +742,6 @@
    "vin": "1FTER4BH5TLE71604",
    "stock": "RA26406",
    "name": "2026 Ford RANGER XL 2WD SUPERCREW 5'",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FT7W2BT7TED54217",
-   "stock": "SD26029",
-   "name": "2026 Ford SUPER DUTY PLATINUM 4WD CR",
    "year": "2026",
    "cond": "new"
   },
@@ -1009,6 +981,13 @@
    "stock": "BR26302A",
    "name": "2022 Mercedes GLC WHITE",
    "year": "2022",
+   "cond": "used"
+  },
+  {
+   "vin": "3FTTW8J35TRA04228",
+   "stock": "BR26308A",
+   "name": "2026 Ford MAVERICK TRUCK AZURE GRAY",
+   "year": "2026",
    "cond": "used"
   },
   {
@@ -1596,6 +1575,13 @@
    "vin": "1C4PJXAG2RW160908",
    "stock": "RA26258A",
    "name": "2024 JEEP WRANGLER SUV GRAY",
+   "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FT8W2BT0RED37613",
+   "stock": "SD26029C",
+   "name": "2024 Ford F-250 TRUCK STAR WHITE 99T",
    "year": "2024",
    "cond": "used"
   },
