@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T15:13:05+00:00",
+ "updated": "2026-12-04T21:05:13+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 233,
+ "count": 236,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -872,6 +872,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FT8W2BM9VEC68505",
+   "stock": "SD27052",
+   "name": "2027 Ford SUPER DUTY KING RANCH 4WD",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "1FBAX2CG8TKB14295",
    "stock": "TR26195",
    "name": "2026 Ford TRANSIT PA T-350 148\" MED",
@@ -1555,6 +1562,20 @@
    "stock": "P8203",
    "name": "2022 Ford F-150 PK WHITE",
    "year": "2022",
+   "cond": "used"
+  },
+  {
+   "vin": "3GNKBHR49SS102679",
+   "stock": "P8204",
+   "name": "2025 Chevrolet BLAZER AWD 4DR LT W/2LT GR",
+   "year": "2025",
+   "cond": "used"
+  },
+  {
+   "vin": "2T36CRAVXTC001383",
+   "stock": "P8205",
+   "name": "2026 Toyo RAV4 LE AWD WHITE",
+   "year": "2026",
    "cond": "used"
   },
   {
