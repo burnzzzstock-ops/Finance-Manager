@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T21:05:13+00:00",
+ "updated": "2026-12-05T20:47:50+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 236,
+ "count": 234,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -1299,13 +1299,6 @@
    "cond": "used"
   },
   {
-   "vin": "5TFAZ5CN2HX042669",
-   "stock": "MA26382C",
-   "name": "2017 Toyo TACOMA BLUE",
-   "year": "2017",
-   "cond": "used"
-  },
-  {
    "vin": "1FT7W2BT5GEB38081",
    "stock": "P6824",
    "name": "2016 Ford SUPER DUTY 4WD CREW CAB 15",
@@ -1618,13 +1611,6 @@
    "stock": "SD26091D",
    "name": "2018 Ford F-150 TRUCK",
    "year": "2018",
-   "cond": "used"
-  },
-  {
-   "vin": "3C6UR5NL8PG593305",
-   "stock": "SD26093A",
-   "name": "2023 RAM",
-   "year": "2023",
    "cond": "used"
   },
   {
