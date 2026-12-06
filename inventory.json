@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:47:50+00:00",
+ "updated": "2026-12-06T20:49:23+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
  "count": 234,
  "vehicles": [
@@ -1054,10 +1054,10 @@
    "cond": "used"
   },
   {
-   "vin": "5LM5J7WC4TGL11531",
-   "stock": "EN27020A",
-   "name": "2026 Lincoln AVIATOR SUV 99C",
-   "year": "2026",
+   "vin": "KM8R74GE6PU522206",
+   "stock": "EN27020B",
+   "name": "2023 Hyundai PALISADE",
+   "year": "2023",
    "cond": "used"
   },
   {
