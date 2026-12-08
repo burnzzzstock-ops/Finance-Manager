@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T20:49:23+00:00",
+ "updated": "2026-12-08T23:42:23+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 234,
+ "count": 245,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -109,6 +109,20 @@
    "cond": "new"
   },
   {
+   "vin": "1FMEE4DP3TLB96679",
+   "stock": "BR26409",
+   "name": "2026 Ford BRONCO HERITAGE EDITION 4",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMEE4DP4TLB96321",
+   "stock": "BR26410",
+   "name": "2026 Ford BRONCO HERITAGE EDITION 4",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
    "vin": "3FMCR9CN5TRE91129",
    "stock": "BS26222",
    "name": "2026 Ford BRONCO SPO OUTER BANKS 4X4",
@@ -154,6 +168,13 @@
    "vin": "3FMCR9BN1VRE22328",
    "stock": "BS27050",
    "name": "2027 Ford BRONCO SPO BIG BEND 4X4 GL",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "3FMCR9BN0VRE24653",
+   "stock": "BS27064",
+   "name": "2027 Ford BRONCO SPO BIG BEND 4X4 SH",
    "year": "2027",
    "cond": "new"
   },
@@ -280,6 +301,20 @@
    "vin": "1FMUK7HHXVGB03127",
    "stock": "ER27048",
    "name": "2027 Ford EXPLORER PLATINUM RWD STAR",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMUK8JH5VGB11362",
+   "stock": "ER27056",
+   "name": "2027 Ford EXPLORER TREMOR 4WD MARSH",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMUK8JH2VGB10833",
+   "stock": "ER27065",
+   "name": "2027 Ford EXPLORER TREMOR 4WD AGATE",
    "year": "2027",
    "cond": "new"
   },
@@ -441,13 +476,6 @@
    "vin": "1FTNF1K82TKF58471",
    "stock": "FT26362",
    "name": "2026 Ford F150 4X2 REGULAR CAB XL",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW7LD4TFC49712",
-   "stock": "FT26363",
-   "name": "2026 Ford F-150 HYBR PLATINUM 4WD SU",
    "year": "2026",
    "cond": "new"
   },
@@ -620,6 +648,41 @@
    "cond": "new"
   },
   {
+   "vin": "1FTFW5L81VKD18387",
+   "stock": "FT27054",
+   "name": "2027 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW2LD1VFA08938",
+   "stock": "FT27057",
+   "name": "2027 Ford F-150 STX 4WD SUPERCREW 5.",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW1L84VKD20790",
+   "stock": "FT27060",
+   "name": "2027 Ford F-150 XL 4WD SUPERCREW 5.5",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW1RG2VFA50515",
+   "stock": "FT27062",
+   "name": "2027 Ford F-150 RAPTOR 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW5L83VFA82205",
+   "stock": "FT27063",
+   "name": "2027 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "3FTCW8TA3TRA09939",
    "stock": "MA26015",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
@@ -665,6 +728,27 @@
    "vin": "3FTCW8TA9VRA08684",
    "stock": "MA27045",
    "name": "2027 Ford MAVERICK LOBO STANDARD AWD",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "3FTTW8A35VRA25518",
+   "stock": "MA27053",
+   "name": "2027 Ford MAVERICK XL FWD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "3FTTW8A31VRA25757",
+   "stock": "MA27058",
+   "name": "2027 Ford MAVERICK XL FWD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "3FTTW8H30VRA25027",
+   "stock": "MA27059",
+   "name": "2027 Ford MAVERICK H XLT FWD SUPERCR",
    "year": "2027",
    "cond": "new"
   },
@@ -741,6 +825,13 @@
   {
    "vin": "1FTER4BH5TLE71604",
    "stock": "RA26406",
+   "name": "2026 Ford RANGER XL 2WD SUPERCREW 5'",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTER4BHXTLE78001",
+   "stock": "RA26408",
    "name": "2026 Ford RANGER XL 2WD SUPERCREW 5'",
    "year": "2026",
    "cond": "new"
@@ -879,6 +970,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FT8W2BM0VED23200",
+   "stock": "SD27061",
+   "name": "2027 Ford SUPER DUTY LARIAT 4WD CREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "1FBAX2CG8TKB14295",
    "stock": "TR26195",
    "name": "2026 Ford TRANSIT PA T-350 148\" MED",
@@ -903,6 +1001,13 @@
    "vin": "1FBAX2Y86VKA42422",
    "stock": "TR27024",
    "name": "2027 Ford TRANSIT PA T-350 148\" LOW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTBR1Y81VKA56149",
+   "stock": "TR27055",
+   "name": "2027 Ford TRANSIT CA T-250 148\" LOW",
    "year": "2027",
    "cond": "new"
   },
@@ -967,13 +1072,6 @@
    "stock": "BR26278A",
    "name": "2024 Ford E-450 CUTA CHASSIS",
    "year": "2024",
-   "cond": "used"
-  },
-  {
-   "vin": "4T1G11AK6NU037678",
-   "stock": "BR26278B",
-   "name": "2022 Toyo CAMRY SEDAN",
-   "year": "2022",
    "cond": "used"
   },
   {
@@ -1250,6 +1348,13 @@
    "cond": "used"
   },
   {
+   "vin": "3GTU2PEJ9JG202788",
+   "stock": "FT26411A",
+   "name": "2018 GMC SIERRA",
+   "year": "2018",
+   "cond": "used"
+  },
+  {
    "vin": "1FMEU15N0PLA95491",
    "stock": "FT80033C",
    "name": "1993 Ford BRONCO 2DR XLT WHITE",
@@ -1289,13 +1394,6 @@
    "stock": "MA26267B",
    "name": "2020 JEEP GLADIATOR TRUCK",
    "year": "2020",
-   "cond": "used"
-  },
-  {
-   "vin": "1C4BJWDG4GL205586",
-   "stock": "MA26382B",
-   "name": "2016 JEEP WRANGLER U SUV GRAY",
-   "year": "2016",
    "cond": "used"
   },
   {
@@ -1467,13 +1565,6 @@
    "cond": "used"
   },
   {
-   "vin": "4T1FA38P97U114541",
-   "stock": "P8185A",
-   "name": "2007 Toyo CAMRY SOLA CONVERTIBLE RED",
-   "year": "2007",
-   "cond": "used"
-  },
-  {
    "vin": "3TMAZ5CN4PM216651",
    "stock": "P8186",
    "name": "2023 Toyo TACOMA 2WD SR5 DOUBLE CAB",
@@ -1579,13 +1670,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FT7W2BT3JEB63164",
-   "stock": "RA26245A",
-   "name": "2018 Ford F-250 TRUCK",
-   "year": "2018",
-   "cond": "used"
-  },
-  {
    "vin": "1C4PJXAG2RW160908",
    "stock": "RA26258A",
    "name": "2024 JEEP WRANGLER SUV GRAY",
@@ -1604,13 +1688,6 @@
    "stock": "SD26085A",
    "name": "2024 Ford F-150 BLACK",
    "year": "2024",
-   "cond": "used"
-  },
-  {
-   "vin": "1FTEW1EP5JFC76723",
-   "stock": "SD26091D",
-   "name": "2018 Ford F-150 TRUCK",
-   "year": "2018",
    "cond": "used"
   },
   {
