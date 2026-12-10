@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T23:42:23+00:00",
+ "updated": "2026-12-10T03:28:15+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 245,
+ "count": 244,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -963,13 +963,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FT8W2BM9VEC68505",
-   "stock": "SD27052",
-   "name": "2027 Ford SUPER DUTY KING RANCH 4WD",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
    "vin": "1FT8W2BM0VED23200",
    "stock": "SD27061",
    "name": "2027 Ford SUPER DUTY LARIAT 4WD CREW",
@@ -1320,10 +1313,10 @@
    "cond": "used"
   },
   {
-   "vin": "1GT49REY9PF124897",
-   "stock": "FT26370A",
-   "name": "2023 GMC SIERRA",
-   "year": "2023",
+   "vin": "1FT7X2B69CED12820",
+   "stock": "FT26370B",
+   "name": "2012 Ford F-250 TRUCK",
+   "year": "2012",
    "cond": "used"
   },
   {
@@ -1670,13 +1663,6 @@
    "cond": "used"
   },
   {
-   "vin": "1C4PJXAG2RW160908",
-   "stock": "RA26258A",
-   "name": "2024 JEEP WRANGLER SUV GRAY",
-   "year": "2024",
-   "cond": "used"
-  },
-  {
    "vin": "1FT8W2BT0RED37613",
    "stock": "SD26029C",
    "name": "2024 Ford F-250 TRUCK STAR WHITE 99T",
@@ -1708,6 +1694,13 @@
    "vin": "1FT8W3BT2REE92881",
    "stock": "SD27021A",
    "name": "2024 Ford SUPER DUTY KING RANCH 4WD",
+   "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FT8W2BM8REC32486",
+   "stock": "SD27052A",
+   "name": "2024 Ford F-250 TRUCK STAR WHITE 99M",
    "year": "2024",
    "cond": "used"
   },
