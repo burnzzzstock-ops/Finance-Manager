@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T03:28:15+00:00",
+ "updated": "2026-12-11T06:03:24+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 244,
+ "count": 243,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -515,13 +515,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTEW2KP4TFC57352",
-   "stock": "FT26374",
-   "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTFW5LD3TFC62410",
    "stock": "FT26375",
    "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
@@ -559,13 +552,6 @@
   {
    "vin": "1FTEW2KP6TKF54601",
    "stock": "FT26385",
-   "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTEW2KP9TKF03674",
-   "stock": "FT26392",
    "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
    "year": "2026",
    "cond": "new"
@@ -1317,6 +1303,13 @@
    "stock": "FT26370B",
    "name": "2012 Ford F-250 TRUCK",
    "year": "2012",
+   "cond": "used"
+  },
+  {
+   "vin": "1FTEW1CF8GKD45219",
+   "stock": "FT26374A",
+   "name": "2016 Ford F-150 TRUCK",
+   "year": "2016",
    "cond": "used"
   },
   {
