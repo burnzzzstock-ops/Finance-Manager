@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T06:03:24+00:00",
+ "updated": "2026-12-12T06:01:05+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 243,
+ "count": 241,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -511,13 +511,6 @@
    "vin": "1FTEW2KP8TFC57225",
    "stock": "FT26373",
    "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW5LD3TFC62410",
-   "stock": "FT26375",
-   "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
    "year": "2026",
    "cond": "new"
   },
@@ -1313,6 +1306,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW1RG9JFB80172",
+   "stock": "FT26375A",
+   "name": "2018 Ford F-150 TRUCK LEAD FOOT 99G",
+   "year": "2018",
+   "cond": "used"
+  },
+  {
    "vin": "3FMCR9C60RRE34144",
    "stock": "FT26381A",
    "name": "2024 Ford BRONCO SPO SUV BLACK",
@@ -1632,20 +1632,6 @@
    "stock": "P8203",
    "name": "2022 Ford F-150 PK WHITE",
    "year": "2022",
-   "cond": "used"
-  },
-  {
-   "vin": "3GNKBHR49SS102679",
-   "stock": "P8204",
-   "name": "2025 Chevrolet BLAZER AWD 4DR LT W/2LT GR",
-   "year": "2025",
-   "cond": "used"
-  },
-  {
-   "vin": "2T36CRAVXTC001383",
-   "stock": "P8205",
-   "name": "2026 Toyo RAV4 LE AWD WHITE",
-   "year": "2026",
    "cond": "used"
   },
   {
