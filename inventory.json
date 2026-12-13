@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:01:05+00:00",
+ "updated": "2026-12-13T04:47:59+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
  "count": 241,
  "vehicles": [
@@ -665,13 +665,6 @@
    "vin": "3FTCW8TA3TRA09939",
    "stock": "MA26015",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "3FTTW8S36TRB64424",
-   "stock": "MA26356",
-   "name": "2026 Ford MAVERICK H LARIAT AWD SUPE",
    "year": "2026",
    "cond": "new"
   },
@@ -1380,6 +1373,13 @@
    "stock": "MA26267B",
    "name": "2020 JEEP GLADIATOR TRUCK",
    "year": "2020",
+   "cond": "used"
+  },
+  {
+   "vin": "1G1ZB5ST8HF104632",
+   "stock": "MA26356A",
+   "name": "2017 Chevrolet MALIBU SEDAN BLACK",
+   "year": "2017",
    "cond": "used"
   },
   {
