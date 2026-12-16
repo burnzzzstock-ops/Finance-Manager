@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T03:55:22+00:00",
+ "updated": "2026-12-16T06:03:01+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 240,
+ "count": 239,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -158,13 +158,6 @@
    "cond": "new"
   },
   {
-   "vin": "3FMCR9BN1VRE06436",
-   "stock": "BS27033",
-   "name": "2027 Ford BRONCO SPO BIG BEND 4X4 GL",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
    "vin": "3FMCR9BN1VRE22328",
    "stock": "BS27050",
    "name": "2027 Ford BRONCO SPO BIG BEND 4X4 GL",
@@ -238,13 +231,6 @@
    "vin": "1FMUK8JH5VGA14727",
    "stock": "ER27001",
    "name": "2027 Ford EXPLORER TREMOR 4WD AVALAN",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
-   "vin": "1FMUK7DH5VGA42341",
-   "stock": "ER27008",
-   "name": "2027 Ford EXPLORER ACTIVE RWD AVALAN",
    "year": "2027",
    "cond": "new"
   },
@@ -1149,6 +1135,13 @@
    "stock": "ER26241B",
    "name": "2022 Chevrolet EQUINOX SUV RED",
    "year": "2022",
+   "cond": "used"
+  },
+  {
+   "vin": "5GZDV23107D124662",
+   "stock": "ER27008A",
+   "name": "2007 Satu RELAY MINIVAN",
+   "year": "2007",
    "cond": "used"
   },
   {
