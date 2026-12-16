@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T06:03:01+00:00",
+ "updated": "2026-12-16T21:18:32+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 239,
+ "count": 243,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -193,6 +193,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FMJU1H81TEA36310",
+   "stock": "EN26414",
+   "name": "2026 Ford EXPEDITION ACTIVE 4X2 STAR",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
    "vin": "1FMJU1MG0VEA37349",
    "stock": "EN27022",
    "name": "2027 Ford EXPEDITION PLATINUM 4X4 ST",
@@ -301,6 +308,13 @@
    "vin": "1FMUK8JH2VGB10833",
    "stock": "ER27065",
    "name": "2027 Ford EXPLORER TREMOR 4WD AGATE",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMWK8HC8VGB06482",
+   "stock": "ER27068",
+   "name": "2027 Ford EXPLORER PLATINUM 4WD AGAT",
    "year": "2027",
    "cond": "new"
   },
@@ -508,13 +522,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTEW2KP8TFC57239",
-   "stock": "FT26377",
-   "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTEW2KP1TFC58507",
    "stock": "FT26378",
    "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
@@ -648,6 +655,27 @@
    "cond": "new"
   },
   {
+   "vin": "1FTFW3L80VFA45018",
+   "stock": "FT27066",
+   "name": "2027 Ford F-150 4WD 4DR CREW CAB PIC",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW5L82VFA64004",
+   "stock": "FT27067",
+   "name": "2027 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTFW5L84VKD27889",
+   "stock": "FT27069",
+   "name": "2027 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "3FTCW8TA3TRA09939",
    "stock": "MA26015",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
@@ -767,13 +795,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTER4GH2TLE65493",
-   "stock": "RA26361",
-   "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTER4GH5TLE69876",
    "stock": "RA26400",
    "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
@@ -791,6 +812,20 @@
    "vin": "1FTER4BHXTLE78001",
    "stock": "RA26408",
    "name": "2026 Ford RANGER XL 2WD SUPERCREW 5'",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTER4HH1TLE77942",
+   "stock": "RA26412",
+   "name": "2026 Ford RANGER XLT 4WD SUPERCREW 5",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTER4HP5TLE80513",
+   "stock": "RA26413",
+   "name": "2026 Ford RANGER XLT 4WD SUPERCREW 5",
    "year": "2026",
    "cond": "new"
   },
@@ -1236,13 +1271,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FTEW1CG3GFA28238",
-   "stock": "FT26292A",
-   "name": "2016 Ford F-150 TRUCK INGOT SILVER 9",
-   "year": "2016",
-   "cond": "used"
-  },
-  {
    "vin": "1FTFW1ED2NFB52134",
    "stock": "FT26318A",
    "name": "2022 Ford F-150 TRUCK AGATE BLACK ME",
@@ -1516,13 +1544,6 @@
    "cond": "used"
   },
   {
-   "vin": "1GNSCSKD5PR400290",
-   "stock": "P8181",
-   "name": "2023 Chevrolet TAHOE 2WD 4DR PREMIER GRAY",
-   "year": "2023",
-   "cond": "used"
-  },
-  {
    "vin": "1V2FR2CA4PC514411",
    "stock": "P8182",
    "name": "2023 Volkswagen ATLAS 3.6L V6 SEL PREMIUM",
@@ -1625,6 +1646,13 @@
    "stock": "RA25139B",
    "name": "2002 Nissan XTERRA SUV SILVER",
    "year": "2002",
+   "cond": "used"
+  },
+  {
+   "vin": "KMHLS4DG5RU761002",
+   "stock": "RA26361B",
+   "name": "2024 Hyundai ELANTRA SEDAN",
+   "year": "2024",
    "cond": "used"
   },
   {
