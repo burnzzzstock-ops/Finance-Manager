@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T21:18:32+00:00",
+ "updated": "2026-12-17T17:59:41+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 243,
+ "count": 234,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -795,6 +795,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FTER4GH2TLE65493",
+   "stock": "RA26361",
+   "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
    "vin": "1FTER4GH5TLE69876",
    "stock": "RA26400",
    "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
@@ -1033,24 +1040,10 @@
    "cond": "used"
   },
   {
-   "vin": "1FMCU0DG5AKD45292",
-   "stock": "BR26238B",
-   "name": "2010 Ford ESCAPE SUV",
-   "year": "2010",
-   "cond": "used"
-  },
-  {
    "vin": "1FMDE5BH6PLB95206",
    "stock": "BR26257A",
    "name": "2023 Ford BRONCO SUV GREY",
    "year": "2023",
-   "cond": "used"
-  },
-  {
-   "vin": "W1N0G8DB6LF819143",
-   "stock": "BR26263A",
-   "name": "2020 Mercedes GLC",
-   "year": "2020",
    "cond": "used"
   },
   {
@@ -1096,13 +1089,6 @@
    "cond": "used"
   },
   {
-   "vin": "4A4AR3AU7FE013331",
-   "stock": "BS26314A",
-   "name": "2015 Mitsubishi OUTLANDER OCTANE BLUE META",
-   "year": "2015",
-   "cond": "used"
-  },
-  {
    "vin": "1FMJU1KT8LEA79054",
    "stock": "EN24227A",
    "name": "2020 Ford EXPEDITION SUV STAR WHITE",
@@ -1145,13 +1131,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FAHP2D96DG197357",
-   "stock": "ER25008B",
-   "name": "2013 Ford TAURUS SEDAN WHITE",
-   "year": "2013",
-   "cond": "used"
-  },
-  {
    "vin": "3FMCR9BN0SRF16938",
    "stock": "ER26211A",
    "name": "2025 Ford BRONCO SPO BIG BEND 4X4 AZ",
@@ -1191,13 +1170,6 @@
    "stock": "FT25314B",
    "name": "2025 GMC SIERRA",
    "year": "2025",
-   "cond": "used"
-  },
-  {
-   "vin": "1FTFW3LD9RFB55956",
-   "stock": "FT26050A",
-   "name": "2024 Ford F-150 TRUCK OXFORD WHITE 9",
-   "year": "2024",
    "cond": "used"
   },
   {
@@ -1247,13 +1219,6 @@
    "stock": "FT26248A",
    "name": "2016 Ford F-150 2WD SUPERCREW 145\" L",
    "year": "2016",
-   "cond": "used"
-  },
-  {
-   "vin": "3FMCR9C62MRA31291",
-   "stock": "FT26251A",
-   "name": "2021 Ford BRONCO SPO SUV AREA 51",
-   "year": "2021",
    "cond": "used"
   },
   {
@@ -1369,13 +1334,6 @@
    "cond": "used"
   },
   {
-   "vin": "5TDZARAH1PS517456",
-   "stock": "MA26252A",
-   "name": "2023 Toyo HIGHLANDER SUV",
-   "year": "2023",
-   "cond": "used"
-  },
-  {
    "vin": "5TDGZRAH8MS531611",
    "stock": "MA26261A",
    "name": "2021 Toyo HIGHLANDER SUV SILVER",
@@ -1408,13 +1366,6 @@
    "stock": "P8116B",
    "name": "2020 Toyo HIGHLANDER SUV",
    "year": "2020",
-   "cond": "used"
-  },
-  {
-   "vin": "1GKS2EKL1RR227878",
-   "stock": "P8127",
-   "name": "2024 GMC YUKON 4WD 4DR DENALI ULTIMA",
-   "year": "2024",
    "cond": "used"
   },
   {
@@ -1649,13 +1600,6 @@
    "cond": "used"
   },
   {
-   "vin": "KMHLS4DG5RU761002",
-   "stock": "RA26361B",
-   "name": "2024 Hyundai ELANTRA SEDAN",
-   "year": "2024",
-   "cond": "used"
-  },
-  {
    "vin": "1FT8W2BT0RED37613",
    "stock": "SD26029C",
    "name": "2024 Ford F-250 TRUCK STAR WHITE 99T",
@@ -1687,13 +1631,6 @@
    "vin": "1FT8W3BT2REE92881",
    "stock": "SD27021A",
    "name": "2024 Ford SUPER DUTY KING RANCH 4WD",
-   "year": "2024",
-   "cond": "used"
-  },
-  {
-   "vin": "1FT8W2BM8REC32486",
-   "stock": "SD27052A",
-   "name": "2024 Ford F-250 TRUCK STAR WHITE 99M",
    "year": "2024",
    "cond": "used"
   },
