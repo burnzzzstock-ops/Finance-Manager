@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T17:59:41+00:00",
+ "updated": "2026-12-18T17:48:03+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 234,
+ "count": 233,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -56,13 +56,6 @@
    "vin": "1FMDE8BH5TLB57168",
    "stock": "BR26346",
    "name": "2026 Ford BRONCO OUTER BANKS 4 DOOR",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FMEE9BPXTLB56177",
-   "stock": "BR26354",
-   "name": "2026 Ford BRONCO BADLANDS 4 DOOR ADV",
    "year": "2026",
    "cond": "new"
   },
@@ -357,13 +350,6 @@
    "vin": "1FTMF1L51TKE74352",
    "stock": "FT26268",
    "name": "2026 Ford F150 4X4 REGULAR CAB XL",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW5L50TFB96410",
-   "stock": "FT26276",
-   "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
    "year": "2026",
    "cond": "new"
   },
@@ -746,13 +732,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FA6P8TH4T5133833",
-   "stock": "MU26326",
-   "name": "2026 Ford MUSTANG ECOBOOST PREMIUM F",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FAGP8UH1T5134599",
    "stock": "MU26359",
    "name": "2026 Ford MUSTANG ECOBOOST CONVERTIB",
@@ -1068,6 +1047,13 @@
    "cond": "used"
   },
   {
+   "vin": "1GCPWBEKXMZ202526",
+   "stock": "BR26354A",
+   "name": "2021 Chevrolet SILVERADO TRUCK",
+   "year": "2021",
+   "cond": "used"
+  },
+  {
    "vin": "SALWR2EF1GA109363",
    "stock": "BS26179A",
    "name": "2016 Land RANGE ROVE",
@@ -1226,6 +1212,13 @@
    "stock": "FT26272B",
    "name": "2020 RAM",
    "year": "2020",
+   "cond": "used"
+  },
+  {
+   "vin": "1FTEW1C43KFD54796",
+   "stock": "FT26276A",
+   "name": "2019 Ford F-150",
+   "year": "2019",
    "cond": "used"
   },
   {
