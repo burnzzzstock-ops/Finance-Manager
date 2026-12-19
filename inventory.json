@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:48:03+00:00",
+ "updated": "2026-12-19T17:14:16+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 233,
+ "count": 237,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -116,6 +116,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FMEE0RR8VLA40319",
+   "stock": "BR27075",
+   "name": "2027 Ford BRONCO 4WD 4DR SUV RAPTOR",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "3FMCR9CN5TRE91129",
    "stock": "BS26222",
    "name": "2026 Ford BRONCO SPO OUTER BANKS 4X4",
@@ -186,13 +193,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FMJU1H81TEA36310",
-   "stock": "EN26414",
-   "name": "2026 Ford EXPEDITION ACTIVE 4X2 STAR",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FMJU1MG0VEA37349",
    "stock": "EN27022",
    "name": "2027 Ford EXPEDITION PLATINUM 4X4 ST",
@@ -210,6 +210,13 @@
    "vin": "1FMJU1H82VEA40899",
    "stock": "EN27041",
    "name": "2027 Ford EXPEDITION ACTIVE 4X2 GLAC",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMJK1MG5VEA53410",
+   "stock": "EN27073",
+   "name": "2027 Ford EXPEDITION 4WD 4DR SUV PLA",
    "year": "2027",
    "cond": "new"
   },
@@ -308,6 +315,13 @@
    "vin": "1FMWK8HC8VGB06482",
    "stock": "ER27068",
    "name": "2027 Ford EXPLORER PLATINUM 4WD AGAT",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMUK8JH6VGB24704",
+   "stock": "ER27074",
+   "name": "2027 Ford EXPLORER TREMOR 4WD STAR W",
    "year": "2027",
    "cond": "new"
   },
@@ -501,13 +515,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTFW1RJ2TFB85583",
-   "stock": "FT26376",
-   "name": "2026 Ford F-150 RAPTOR 4WD SUPERCREW",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTEW2KP1TFC58507",
    "stock": "FT26378",
    "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
@@ -662,6 +669,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FTFW3L82VFA12697",
+   "stock": "FT27072",
+   "name": "2027 Ford F-150 4WD 4DR PICKUP XLT C",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "3FTCW8TA3TRA09939",
    "stock": "MA26015",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
@@ -729,6 +743,13 @@
    "stock": "ME26321",
    "name": "2026 Ford MUSTANG MA PREMIUM RWD STA",
    "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "3FMTK3R71VMA01215",
+   "stock": "ME27071",
+   "name": "2027 Ford MUSTANG MA RWD 4DR SUV PRE",
+   "year": "2027",
    "cond": "new"
   },
   {
@@ -984,6 +1005,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FBVU4XGXVKA62736",
+   "stock": "TR27070",
+   "name": "2027 Ford TRANSIT PA RWD 3DR VAN XL",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "1V2ER2CA6KC543686",
    "stock": "BR25268B",
    "name": "2019 Volkswagen ATLAS SUV",
@@ -1217,7 +1245,7 @@
   {
    "vin": "1FTEW1C43KFD54796",
    "stock": "FT26276A",
-   "name": "2019 Ford F-150",
+   "name": "2019 Ford F-150 RED",
    "year": "2019",
    "cond": "used"
   },
@@ -1278,6 +1306,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW1RG0TFA21639",
+   "stock": "FT26376A",
+   "name": "2026 Ford F-150 TRUCK AVALANCHE GRAY",
+   "year": "2026",
+   "cond": "used"
+  },
+  {
    "vin": "3FMCR9C60RRE34144",
    "stock": "FT26381A",
    "name": "2024 Ford BRONCO SPO SUV BLACK",
@@ -1331,13 +1366,6 @@
    "stock": "MA26261A",
    "name": "2021 Toyo HIGHLANDER SUV SILVER",
    "year": "2021",
-   "cond": "used"
-  },
-  {
-   "vin": "1C6JJTAG5LL212790",
-   "stock": "MA26267B",
-   "name": "2020 JEEP GLADIATOR TRUCK",
-   "year": "2020",
    "cond": "used"
   },
   {
@@ -1614,10 +1642,10 @@
    "cond": "used"
   },
   {
-   "vin": "1FT8W3BM9RED05239",
-   "stock": "SD27002A",
-   "name": "2024 Ford F-350 TRUCK CARBONIZED GRA",
-   "year": "2024",
+   "vin": "1GCUYDED0LZ112715",
+   "stock": "SD27002B",
+   "name": "2020 Chevrolet SILVERADO",
+   "year": "2020",
    "cond": "used"
   },
   {
