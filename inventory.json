@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T17:14:16+00:00",
+ "updated": "2026-12-20T17:27:03+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 237,
+ "count": 235,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -175,13 +175,6 @@
    "vin": "1FMJU1M88TEA31501",
    "stock": "EN26092",
    "name": "2026 Ford EXPEDITION PLATINUM 4X4 GL",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FMJU1H85TEA31868",
-   "stock": "EN26161",
-   "name": "2026 Ford EXPEDITION ACTIVE 4X2 AGAT",
    "year": "2026",
    "cond": "new"
   },
@@ -1124,6 +1117,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW1EDXMFB40165",
+   "stock": "EN26161A",
+   "name": "2021 Ford F-150 TRUCK CARBONIZED GRA",
+   "year": "2021",
+   "cond": "used"
+  },
+  {
    "vin": "1FMJU1HTXMEA15462",
    "stock": "EN26186A",
    "name": "2021 Ford EXPEDITION SUV",
@@ -1278,13 +1278,6 @@
    "cond": "used"
   },
   {
-   "vin": "4JGDA5JB2FA489382",
-   "stock": "FT26358A",
-   "name": "2015 Mercedes ML SUV WHITE",
-   "year": "2015",
-   "cond": "used"
-  },
-  {
    "vin": "1FT7X2B69CED12820",
    "stock": "FT26370B",
    "name": "2012 Ford F-250 TRUCK",
@@ -1299,10 +1292,10 @@
    "cond": "used"
   },
   {
-   "vin": "1FTFW1RG9JFB80172",
-   "stock": "FT26375A",
-   "name": "2018 Ford F-150 TRUCK LEAD FOOT 99G",
-   "year": "2018",
+   "vin": "3GTU2VEC6EG336010",
+   "stock": "FT26375B",
+   "name": "2014 GMC SIERRA",
+   "year": "2014",
    "cond": "used"
   },
   {
@@ -1464,13 +1457,6 @@
    "stock": "P8168",
    "name": "2019 Ford SUPER DUTY PLATINUM 4WD CR",
    "year": "2019",
-   "cond": "used"
-  },
-  {
-   "vin": "5N1DR3DKXNC271024",
-   "stock": "P8169A",
-   "name": "2022 Nissan PATHFINDER SUV BLACK",
-   "year": "2022",
    "cond": "used"
   },
   {
