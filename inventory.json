@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T17:27:03+00:00",
+ "updated": "2026-12-22T19:32:32+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 235,
+ "count": 236,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -368,13 +368,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTEW5K81TFB99968",
-   "stock": "FT26285",
-   "name": "2026 Ford F150 4X2 SUPERCREW LARIAT-",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTFW3L81TKE90243",
    "stock": "FT26289",
    "name": "2026 Ford F-150 XLT 4WD SUPERCREW 5.",
@@ -501,13 +494,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FTEW2KP8TFC57225",
-   "stock": "FT26373",
-   "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FTEW2KP1TFC58507",
    "stock": "FT26378",
    "name": "2026 Ford F-150 STX 2WD SUPERCREW 5.",
@@ -553,6 +539,13 @@
    "vin": "1FTFW5L87TKF64163",
    "stock": "FT26399",
    "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FTEW2LP7TKF11108",
+   "stock": "FT26415",
+   "name": "2026 Ford F-150 STX 4WD SUPERCREW 5.",
    "year": "2026",
    "cond": "new"
   },
@@ -669,6 +662,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FTFW5L82VFA06538",
+   "stock": "FT27076",
+   "name": "2027 Ford F-150 LARIAT 4WD SUPERCREW",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
    "vin": "3FTCW8TA3TRA09939",
    "stock": "MA26015",
    "name": "2026 Ford MAVERICK LOBO STANDARD AWD",
@@ -692,13 +692,6 @@
   {
    "vin": "3FTTW8H31VRA13663",
    "stock": "MA27038",
-   "name": "2027 Ford MAVERICK H XLT FWD SUPERCR",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
-   "vin": "3FTTW8H34VRA13270",
-   "stock": "MA27040",
    "name": "2027 Ford MAVERICK H XLT FWD SUPERCR",
    "year": "2027",
    "cond": "new"
@@ -728,6 +721,13 @@
    "vin": "3FTTW8H30VRA25027",
    "stock": "MA27059",
    "name": "2027 Ford MAVERICK H XLT FWD SUPERCR",
+   "year": "2027",
+   "cond": "new"
+  },
+  {
+   "vin": "3FTTW8S38VRA17797",
+   "stock": "MA27077",
+   "name": "2027 Ford MAVERICK H AWD 4DR PICKUP",
    "year": "2027",
    "cond": "new"
   },
@@ -784,13 +784,6 @@
    "vin": "1FTER4KH5TLE13962",
    "stock": "RA26111",
    "name": "2026 Ford RANGER LARIAT 4WD SUPERCRE",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTER4GH2TLE65493",
-   "stock": "RA26361",
-   "name": "2026 Ford RANGER XLT 2WD SUPERCREW 5",
    "year": "2026",
    "cond": "new"
   },
@@ -1257,6 +1250,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW5L59RFC04416",
+   "stock": "FT26285A",
+   "name": "2024 Ford F-150 STAR WHITE METALLIC",
+   "year": "2024",
+   "cond": "used"
+  },
+  {
    "vin": "1FTFW1ED2NFB52134",
    "stock": "FT26318A",
    "name": "2022 Ford F-150 TRUCK AGATE BLACK ME",
@@ -1366,6 +1366,13 @@
    "stock": "MA26356A",
    "name": "2017 Chevrolet MALIBU SEDAN BLACK",
    "year": "2017",
+   "cond": "used"
+  },
+  {
+   "vin": "1FMCU0GD7KUC48912",
+   "stock": "MA27040A",
+   "name": "2019 Ford ESCAPE",
+   "year": "2019",
    "cond": "used"
   },
   {
