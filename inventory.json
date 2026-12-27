@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T19:06:22+00:00",
+ "updated": "2026-12-27T18:11:08+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 230,
+ "count": 229,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -343,13 +343,6 @@
    "vin": "1FTEX1K81TKE24189",
    "stock": "FT26212",
    "name": "2026 Ford F150 4X2 SUPERCAB XL",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW3L50TFB35868",
-   "stock": "FT26220",
-   "name": "2026 Ford F-150 XLT 4WD SUPERCREW 5.",
    "year": "2026",
    "cond": "new"
   },
@@ -1124,10 +1117,10 @@
    "cond": "used"
   },
   {
-   "vin": "2FMPK3K94LBA72842",
-   "stock": "ER26224A",
-   "name": "2020 Ford EDGE",
-   "year": "2020",
+   "vin": "3VWJX7ATXDM660774",
+   "stock": "ER26224B",
+   "name": "2013 Volkswagen BEETLE HATCHBACK",
+   "year": "2013",
    "cond": "used"
   },
   {
@@ -1198,6 +1191,13 @@
    "stock": "FT26219B",
    "name": "2024 Ford F-250 TRUCK ICONIC SILVER",
    "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FTEW2LP8SKF20513",
+   "stock": "FT26220A",
+   "name": "2025 Ford F-150 TRUCK AGATE BLACK ME",
+   "year": "2025",
    "cond": "used"
   },
   {
@@ -1296,13 +1296,6 @@
    "stock": "FT26391A",
    "name": "2019 GMC SIERRA",
    "year": "2019",
-   "cond": "used"
-  },
-  {
-   "vin": "1FTFW1E85NKD67968",
-   "stock": "FT26402A",
-   "name": "2022 Ford F-150 TRUCK",
-   "year": "2022",
    "cond": "used"
   },
   {
