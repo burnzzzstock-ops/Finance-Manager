@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T18:11:08+00:00",
+ "updated": "2026-12-29T20:17:44+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 229,
+ "count": 228,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -676,13 +676,6 @@
    "cond": "new"
   },
   {
-   "vin": "3FTCW8TA9VRA08684",
-   "stock": "MA27045",
-   "name": "2027 Ford MAVERICK LOBO STANDARD AWD",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
    "vin": "3FTTW8A31VRA25757",
    "stock": "MA27058",
    "name": "2027 Ford MAVERICK XL FWD SUPERCREW",
@@ -1089,13 +1082,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FMJU1HTXMEA15462",
-   "stock": "EN26186A",
-   "name": "2021 Ford EXPEDITION SUV",
-   "year": "2021",
-   "cond": "used"
-  },
-  {
    "vin": "KM8R74GE6PU522206",
    "stock": "EN27020B",
    "name": "2023 Hyundai PALISADE",
@@ -1119,7 +1105,7 @@
   {
    "vin": "3VWJX7ATXDM660774",
    "stock": "ER26224B",
-   "name": "2013 Volkswagen BEETLE HATCHBACK",
+   "name": "2013 Volkswagen BEETLE HATCHBACK WHITE",
    "year": "2013",
    "cond": "used"
   },
@@ -1271,10 +1257,10 @@
    "cond": "used"
   },
   {
-   "vin": "3GTU2VEC6EG336010",
-   "stock": "FT26375B",
-   "name": "2014 GMC SIERRA",
-   "year": "2014",
+   "vin": "1FTFW1RG9JFB80172",
+   "stock": "FT26375A",
+   "name": "2018 Ford F-150 TRUCK LEAD FOOT 99G",
+   "year": "2018",
    "cond": "used"
   },
   {
@@ -1338,6 +1324,13 @@
    "stock": "MA26356A",
    "name": "2017 Chevrolet MALIBU SEDAN BLACK",
    "year": "2017",
+   "cond": "used"
+  },
+  {
+   "vin": "3FTTW8H98RRA85339",
+   "stock": "MA27045A",
+   "name": "2024 Ford MAVERICK CACTUS GRAY",
+   "year": "2024",
    "cond": "used"
   },
   {
@@ -1588,7 +1581,7 @@
   {
    "vin": "1GCUYDED0LZ112715",
    "stock": "SD27002B",
-   "name": "2020 Chevrolet SILVERADO",
+   "name": "2020 Chevrolet SILVERADO TRUCK BLACK",
    "year": "2020",
    "cond": "used"
   },
