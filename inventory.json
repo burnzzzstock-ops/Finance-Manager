@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T20:17:44+00:00",
+ "updated": "2026-12-30T19:49:44+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 228,
+ "count": 226,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -711,13 +711,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FAGP8UH1T5134599",
-   "stock": "MU26359",
-   "name": "2026 Ford MUSTANG ECOBOOST CONVERTIB",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
    "vin": "1FA6P8CF9T5416436",
    "stock": "MU26386",
    "name": "2026 Ford MUSTANG GT PREMIUM FASTBAC",
@@ -896,13 +889,6 @@
    "vin": "1FT8W2BM5VED12211",
    "stock": "SD27042",
    "name": "2027 Ford SUPER DUTY XLT 4WD CREW CA",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
-   "vin": "1FT8W2BM0VEC37935",
-   "stock": "SD27043",
-   "name": "2027 Ford SUPER DUTY LARIAT 4WD CREW",
    "year": "2027",
    "cond": "new"
   },
@@ -1257,13 +1243,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FTFW1RG9JFB80172",
-   "stock": "FT26375A",
-   "name": "2018 Ford F-150 TRUCK LEAD FOOT 99G",
-   "year": "2018",
-   "cond": "used"
-  },
-  {
    "vin": "1FTFW1RG0TFA21639",
    "stock": "FT26376A",
    "name": "2026 Ford F-150 TRUCK AVALANCHE GRAY",
@@ -1331,6 +1310,13 @@
    "stock": "MA27045A",
    "name": "2024 Ford MAVERICK CACTUS GRAY",
    "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FATP8UH3M5153171",
+   "stock": "MU26359A",
+   "name": "2021 Ford MUSTANG CONVERTIBLE SILVER",
+   "year": "2021",
    "cond": "used"
   },
   {
@@ -1544,13 +1530,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FTFW1E57NFA89248",
-   "stock": "P8203",
-   "name": "2022 Ford F-150 PK WHITE",
-   "year": "2022",
-   "cond": "used"
-  },
-  {
    "vin": "5N1ED28T82C562715",
    "stock": "RA25139B",
    "name": "2002 Nissan XTERRA SUV SILVER",
@@ -1590,6 +1569,13 @@
    "stock": "SD27021A",
    "name": "2024 Ford SUPER DUTY KING RANCH 4WD",
    "year": "2024",
+   "cond": "used"
+  },
+  {
+   "vin": "1FTFW1RGXSFA72936",
+   "stock": "SD27043A",
+   "name": "2025 Ford F-150 TRUCK SHELTER GREEN",
+   "year": "2025",
    "cond": "used"
   },
   {
