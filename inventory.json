@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:49:44+00:00",
+ "updated": "2026-12-31T20:04:15+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
  "count": 226,
  "vehicles": [
@@ -112,6 +112,13 @@
    "vin": "1FMEE4DP4TLB96321",
    "stock": "BR26410",
    "name": "2026 Ford BRONCO HERITAGE EDITION 4",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
+   "vin": "1FMDE7BH6TLB86799",
+   "stock": "BR26416",
+   "name": "2026 Ford BRONCO BIG BEND 4 DOOR 4X4",
    "year": "2026",
    "cond": "new"
   },
@@ -364,13 +371,6 @@
    "vin": "1FTFW3L81TKE90243",
    "stock": "FT26289",
    "name": "2026 Ford F-150 XLT 4WD SUPERCREW 5.",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW7L86TFB79777",
-   "stock": "FT26294",
-   "name": "2026 Ford F-150 PLATINUM 4WD SUPERCR",
    "year": "2026",
    "cond": "new"
   },
@@ -851,13 +851,6 @@
    "cond": "new"
   },
   {
-   "vin": "1FT8W2BM9VEC78399",
-   "stock": "SD27027",
-   "name": "2027 Ford SUPER DUTY KING RANCH 4WD",
-   "year": "2027",
-   "cond": "new"
-  },
-  {
    "vin": "1FT8W2BM6VEC88128",
    "stock": "SD27030",
    "name": "2027 Ford SUPER DUTY LARIAT 4WD CREW",
@@ -1208,6 +1201,13 @@
    "cond": "used"
   },
   {
+   "vin": "1FTFW5LD6TFB16891",
+   "stock": "FT26294A",
+   "name": "2026 Ford F-150 TRUCK ANTIMATTER BLU",
+   "year": "2026",
+   "cond": "used"
+  },
+  {
    "vin": "1FTFW1ED2NFB52134",
    "stock": "FT26318A",
    "name": "2022 Ford F-150 TRUCK AGATE BLACK ME",
@@ -1383,10 +1383,10 @@
    "cond": "used"
   },
   {
-   "vin": "5LM5J7XC1SGL00550",
-   "stock": "P8160",
-   "name": "2025 Lincoln AVIATOR RESERVE AWD SUV BL",
-   "year": "2025",
+   "vin": "1C4RJHAG1PC566420",
+   "stock": "P8160A",
+   "name": "2023 JEEP GRAND CHER SUV BLACK",
+   "year": "2023",
    "cond": "used"
   },
   {
@@ -1495,13 +1495,6 @@
    "cond": "used"
   },
   {
-   "vin": "1FTEW1EPXGFC96720",
-   "stock": "P8195",
-   "name": "2016 Ford F-150 XLT PICKUP SILVER",
-   "year": "2016",
-   "cond": "used"
-  },
-  {
    "vin": "3GCPYCEF0LG181428",
    "stock": "P8197A",
    "name": "2020 Chevrolet SILVERADO",
@@ -1576,6 +1569,13 @@
    "stock": "SD27043A",
    "name": "2025 Ford F-150 TRUCK SHELTER GREEN",
    "year": "2025",
+   "cond": "used"
+  },
+  {
+   "vin": "1FT8W2BM2REF22819",
+   "stock": "SD27078A",
+   "name": "2024 Ford F-250 TRUCK BLACK 99M",
+   "year": "2024",
    "cond": "used"
   },
   {
