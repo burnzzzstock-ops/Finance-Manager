@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T20:04:15+00:00",
+ "updated": "2027-01-01T20:15:41+00:00",
  "source": "REPORT.PDF + REPORT.PDF",
- "count": 226,
+ "count": 225,
  "vehicles": [
   {
    "vin": "1FMDE7BH1TLA91793",
@@ -123,6 +123,13 @@
    "cond": "new"
   },
   {
+   "vin": "1FMDE7BH7TLB89288",
+   "stock": "BR26417",
+   "name": "2026 Ford BRONCO BIG BEND 4 DOOR 4X4",
+   "year": "2026",
+   "cond": "new"
+  },
+  {
    "vin": "1FMEE0RR8VLA40319",
    "stock": "BR27075",
    "name": "2027 Ford BRONCO 4WD 4DR SUV RAPTOR",
@@ -190,13 +197,6 @@
    "stock": "EN26205",
    "name": "2026 Ford EXPEDITION ACTIVE 4X2 AGAT",
    "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FMJU1MG0VEA37349",
-   "stock": "EN27022",
-   "name": "2027 Ford EXPEDITION PLATINUM 4X4 ST",
-   "year": "2027",
    "cond": "new"
   },
   {
@@ -461,13 +461,6 @@
   {
    "vin": "1FTFW5L88TKF40339",
    "stock": "FT26367",
-   "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
-   "year": "2026",
-   "cond": "new"
-  },
-  {
-   "vin": "1FTFW5L85TFC08853",
-   "stock": "FT26368",
    "name": "2026 Ford F-150 LARIAT 4WD SUPERCREW",
    "year": "2026",
    "cond": "new"
@@ -1075,10 +1068,10 @@
    "cond": "used"
   },
   {
-   "vin": "3FMCR9BN0SRF16938",
-   "stock": "ER26211A",
-   "name": "2025 Ford BRONCO SPO BIG BEND 4X4 AZ",
-   "year": "2025",
+   "vin": "1GTG5DENXH1250363",
+   "stock": "ER26211B",
+   "name": "2017 GMC CANYON TRUCK WHITE",
+   "year": "2017",
    "cond": "used"
   },
   {
@@ -1114,13 +1107,6 @@
    "stock": "FT25314B",
    "name": "2025 GMC SIERRA",
    "year": "2025",
-   "cond": "used"
-  },
-  {
-   "vin": "3FA6P0K93FR103767",
-   "stock": "FT26056A",
-   "name": "2015 Ford FUSION",
-   "year": "2015",
    "cond": "used"
   },
   {
@@ -1527,6 +1513,13 @@
    "stock": "RA25139B",
    "name": "2002 Nissan XTERRA SUV SILVER",
    "year": "2002",
+   "cond": "used"
+  },
+  {
+   "vin": "1FT7W2BT3JEB63164",
+   "stock": "RA26245A",
+   "name": "2018 Ford F-250 TRUCK",
+   "year": "2018",
    "cond": "used"
   },
   {
